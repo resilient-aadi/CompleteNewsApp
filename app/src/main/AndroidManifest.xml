@@ -14,7 +14,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.NewsApp">
 
-        <activity android:name=".presentation.NewsAppMainActivity"
+        <activity android:name=".presentation.ui.NewsAppMainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
