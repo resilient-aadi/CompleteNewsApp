@@ -55,7 +55,7 @@ class NewsAppMainActivity : AppCompatActivity() {
                 }
 
                 is UiState.Error ->{
-
+                     ErrorScreen()
                 }
             }
 
