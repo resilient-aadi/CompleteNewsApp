@@ -1,10 +1,10 @@
-package me.amitshekhar.newsapp.data.repository
+package com.example.newsapp.data.repository
 
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.map
-import me.amitshekhar.newsapp.data.api.NetworkService
-import me.amitshekhar.newsapp.data.model.Article
+import com.example.newsapp.data.api.NetworkService
+import com.example.newsapp.data.model.Article
 import javax.inject.Inject
 import javax.inject.Singleton
 

@@ -29,8 +29,8 @@ import coil3.compose.AsyncImage
 import com.example.newsapp.MyApplication
 import com.example.newsapp.di.component.DaggerActivityComponent
 import com.example.newsapp.di.modules.ActivityModule
-import me.amitshekhar.newsapp.data.model.Article
-import me.amitshekhar.newsapp.ui.base.UiState
+import com.example.newsapp.data.model.Article
+import com.example.newsapp.presentation.base.UiState
 import javax.inject.Inject
 
 class NewsAppMainActivity : AppCompatActivity() {

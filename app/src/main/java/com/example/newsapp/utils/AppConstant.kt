@@ -1,4 +1,4 @@
-package me.amitshekhar.newsapp.utils
+package com.example.newsapp.utils
 
 object AppConstant {
 

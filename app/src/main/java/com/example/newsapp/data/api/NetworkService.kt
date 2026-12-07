@@ -1,7 +1,7 @@
-package me.amitshekhar.newsapp.data.api
+package com.example.newsapp.data.api
 
-import me.amitshekhar.newsapp.data.model.TopHeadlinesResponse
-import me.amitshekhar.newsapp.utils.AppConstant.API_KEY
+import com.example.newsapp.data.model.TopHeadlinesResponse
+import com.example.newsapp.utils.AppConstant.API_KEY
 import retrofit2.http.GET
 import retrofit2.http.Headers
 import retrofit2.http.Query

@@ -1,4 +1,4 @@
-package me.amitshekhar.newsapp.ui.base
+package com.example.newsapp.presentation.base
 
 sealed interface UiState<out T> {
 

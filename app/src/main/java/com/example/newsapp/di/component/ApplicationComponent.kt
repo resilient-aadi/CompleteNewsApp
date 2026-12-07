@@ -6,8 +6,8 @@ import com.example.newsapp.MyApplication
 import com.example.newsapp.di.ApplicationContext
 import com.example.newsapp.di.modules.ApplicationModule
 import dagger.Component
-import me.amitshekhar.newsapp.data.api.NetworkService
-import me.amitshekhar.newsapp.data.repository.TopHeadlineRepository
+import com.example.newsapp.data.api.NetworkService
+import com.example.newsapp.data.repository.TopHeadlineRepository
 import javax.inject.Singleton
 
 @Singleton

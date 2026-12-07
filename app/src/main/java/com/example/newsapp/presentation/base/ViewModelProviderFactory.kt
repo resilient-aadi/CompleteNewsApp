@@ -1,4 +1,4 @@
-package me.amitshekhar.newsapp.ui.base
+package com.example.newsapp.presentation.base
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider

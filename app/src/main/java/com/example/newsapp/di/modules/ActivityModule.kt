@@ -7,8 +7,8 @@ import com.example.newsapp.di.ActivityContext
 import com.example.newsapp.presentation.ui.TopHeadlineViewModel
 import dagger.Module
 import dagger.Provides
-import me.amitshekhar.newsapp.data.repository.TopHeadlineRepository
-import me.amitshekhar.newsapp.ui.base.ViewModelProviderFactory
+import com.example.newsapp.data.repository.TopHeadlineRepository
+import com.example.newsapp.presentation.base.ViewModelProviderFactory
 
 @Module
 class ActivityModule(private val activity: AppCompatActivity) {

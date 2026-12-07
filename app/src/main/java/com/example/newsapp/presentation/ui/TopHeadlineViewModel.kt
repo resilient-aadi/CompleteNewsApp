@@ -6,10 +6,10 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.launch
-import me.amitshekhar.newsapp.data.model.Article
-import me.amitshekhar.newsapp.data.repository.TopHeadlineRepository
-import me.amitshekhar.newsapp.ui.base.UiState
-import me.amitshekhar.newsapp.utils.AppConstant.COUNTRY
+import com.example.newsapp.data.model.Article
+import com.example.newsapp.data.repository.TopHeadlineRepository
+import com.example.newsapp.presentation.base.UiState
+import com.example.newsapp.utils.AppConstant.COUNTRY
 
 class TopHeadlineViewModel(private val topHeadlineRepository: TopHeadlineRepository) : ViewModel() {
 
