@@ -1,24 +1,19 @@
 package com.example.newsapp.di.modules
 
-import android.content.Context
-import com.example.newsapp.MyApplication
-import com.example.newsapp.di.ApplicationContext
+import com.example.newsapp.data.api.NetworkService
 import com.example.newsapp.di.BaseUrl
 import dagger.Module
 import dagger.Provides
-import com.example.newsapp.data.api.NetworkService
+import dagger.hilt.InstallIn
+import dagger.hilt.components.SingletonComponent
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 import javax.inject.Singleton
 
-@Module
-class ApplicationModule(private val application: MyApplication) {
 
-    @ApplicationContext
-    @Provides
-    fun provideContext(): Context {
-        return application
-    }
+@Module
+@InstallIn(SingletonComponent::class)
+class ApplicationModule() {
 
     @BaseUrl
     @Provides

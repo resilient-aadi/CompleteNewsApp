@@ -2,6 +2,7 @@ package com.example.newsapp.presentation.ui
 
 import android.os.Bundle
 import androidx.activity.compose.setContent
+import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -26,36 +27,31 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
-import com.example.newsapp.MyApplication
-import com.example.newsapp.di.component.DaggerActivityComponent
-import com.example.newsapp.di.modules.ActivityModule
 import com.example.newsapp.data.model.Article
 import com.example.newsapp.presentation.base.UiState
-import javax.inject.Inject
+import dagger.hilt.android.AndroidEntryPoint
 
+@AndroidEntryPoint
 class NewsAppMainActivity : AppCompatActivity() {
 
-    @Inject
-    lateinit var topHeadlineViewModel: TopHeadlineViewModel
+    val topHeadlineViewModel: TopHeadlineViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        injectDependencies()
         setContent {
             val news = topHeadlineViewModel.uiState.collectAsStateWithLifecycle().value
-            when(news)
-            {
-                is UiState.Loading ->{
+            when (news) {
+                is UiState.Loading -> {
 
                     CircularProgressIndicator()
                 }
 
-                is UiState.Success ->{
+                is UiState.Success -> {
                     ArticlesScreen(news.data)
                 }
 
-                is UiState.Error ->{
-                     ErrorScreen()
+                is UiState.Error -> {
+                    ErrorScreen()
                 }
             }
 
@@ -63,24 +59,20 @@ class NewsAppMainActivity : AppCompatActivity() {
 
 
     }
-    private fun injectDependencies() {
-        DaggerActivityComponent.builder()
-            .applicationComponent((application as MyApplication).applicationComponent)
-            .activityModule(ActivityModule(this)).build().inject(this)
-    }
 }
 
 
 @Composable
-fun ErrorScreen(){
+fun ErrorScreen() {
     Box(
         modifier = Modifier.fillMaxSize(),
         contentAlignment = Alignment.Center
-    ){
-        Text(text = " Something went wrong",)
+    ) {
+        Text(text = " Something went wrong")
     }
 
 }
+
 @Composable
 fun ArticlesScreen(
     articles: List<Article>
