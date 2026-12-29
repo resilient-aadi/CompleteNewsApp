@@ -5,7 +5,6 @@ plugins {
     alias(libs.plugins.kotlin.parcelize)
     alias(libs.plugins.ksp)
     alias(libs.plugins.room)
-    alias(libs.plugins.hilt)
 }
 
 android {
@@ -79,10 +78,8 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
 
     // Dagger 2 (manual graph — no Hilt plugin)
-    implementation(libs.hilt.android)
-    ksp(libs.hilt.compiler)
+    implementation(libs.dagger)
     ksp(libs.dagger.compiler)
-
     // Room
     implementation(libs.androidx.room.runtime)
     implementation(libs.androidx.room.ktx)
